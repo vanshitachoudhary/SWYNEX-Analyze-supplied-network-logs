@@ -1,0 +1,11 @@
+$ analyze_logs.py --input validation/test-inputs/T06_duplicate_event_id.csv --out-dir validation/test-output/T06 --baseline input/asset_register_task1.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T06_duplicate_event_id.csv  rows read: 2
+Baseline: baseline loaded from input/asset_register_task1.csv (3 assets)
+Valid alerts: 1  Rejected: 1
+Verdicts: {'likely_false_positive': 1}
+  LAB-03: 1 alerts, FP=1, TP=0, review=0, matches Task 1: NO
+  REJECTED line 3 (EVENT-9401): duplicate event_id
+Wrote outputs to validation/test-output/T06
+--- stderr ---

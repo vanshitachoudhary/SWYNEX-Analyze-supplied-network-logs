@@ -1,0 +1,3 @@
+event_id,asset,service,severity,event_type,decision,verdict,rule_id,rationale
+EVENT-9301,LAB-02,Repair,low,access_denied,allow,needs_analyst_review,R3,event_type says access_denied but decision is allow (contradictory); not auto-dismissed
+EVENT-9302,LAB-02,Repair,low,login,allow,likely_false_positive,R1,low severity and allowed; no escalation or block recorded

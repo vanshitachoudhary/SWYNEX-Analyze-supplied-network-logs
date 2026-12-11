@@ -1,0 +1,12 @@
+# independent check (awk, not the Python script) of expected verdicts
+# rules: access_denied+allow -> review; low+allow -> FP; high+deny -> TP; else review
+FP events: EVENT-0010(LAB-02) EVENT-0015(LAB-02)
+LAB-01 likely_true_positive 1
+LAB-01 needs_analyst_review 7
+LAB-01 total 8
+LAB-02 likely_false_positive 2
+LAB-02 needs_analyst_review 8
+LAB-02 total 10
+LAB-03 likely_true_positive 1
+LAB-03 needs_analyst_review 5
+LAB-03 total 6

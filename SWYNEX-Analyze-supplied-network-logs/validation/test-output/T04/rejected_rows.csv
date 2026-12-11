@@ -1,0 +1,2 @@
+line,event_id,asset,service,severity,event_type,decision,reason
+3,EVENT-9202,LAB-09,Repair,low,login,allow,asset not in baseline asset register

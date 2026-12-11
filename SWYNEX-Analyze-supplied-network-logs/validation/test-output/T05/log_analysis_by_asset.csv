@@ -1,0 +1,2 @@
+asset_id,owner,baseline_event_count,analyzed_alerts,reconciles_with_task1,severity_high,severity_medium,severity_low,decision_allow,decision_deny,decision_review,likely_false_positive,likely_true_positive,needs_analyst_review,false_positive_rate_pct,false_positive_event_ids
+LAB-02,NOT SUPPLIED,10,2,NO,0,0,2,2,0,0,1,0,1,50.0,EVENT-9302

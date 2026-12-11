@@ -1,0 +1,8 @@
+Input: input/practice-data.csv  rows read: 24
+Baseline: baseline loaded from input/asset_register_task1.csv (3 assets)
+Valid alerts: 24  Rejected: 0
+Verdicts: {'needs_analyst_review': 20, 'likely_true_positive': 2, 'likely_false_positive': 2}
+  LAB-01: 8 alerts, FP=0, TP=1, review=7, matches Task 1: yes
+  LAB-02: 10 alerts, FP=2, TP=0, review=8, matches Task 1: yes
+  LAB-03: 6 alerts, FP=0, TP=1, review=5, matches Task 1: yes
+Wrote outputs to output

@@ -1,0 +1,2 @@
+asset_id,owner,baseline_event_count,analyzed_alerts,reconciles_with_task1,severity_high,severity_medium,severity_low,decision_allow,decision_deny,decision_review,likely_false_positive,likely_true_positive,needs_analyst_review,false_positive_rate_pct,false_positive_event_ids
+LAB-01,NOT SUPPLIED,8,1,NO,0,0,1,0,0,1,0,0,1,0.0,none

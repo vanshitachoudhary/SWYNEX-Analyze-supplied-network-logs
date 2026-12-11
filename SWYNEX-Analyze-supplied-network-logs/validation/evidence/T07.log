@@ -1,0 +1,5 @@
+$ analyze_logs.py --input validation/test-inputs/T07_missing_column.csv --out-dir validation/test-output/T07 --baseline input/asset_register_task1.csv
+exit code: 2
+--- stdout ---
+ERROR: missing required column(s): decision
+--- stderr ---

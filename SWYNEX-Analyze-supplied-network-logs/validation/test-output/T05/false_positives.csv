@@ -1,0 +1,2 @@
+event_id,asset,service,severity,event_type,decision,verdict,rule_id,rationale
+EVENT-9302,LAB-02,Repair,low,login,allow,likely_false_positive,R1,low severity and allowed; no escalation or block recorded

@@ -1,0 +1,11 @@
+$ analyze_logs.py --input validation/test-inputs/T04_unknown_asset.csv --out-dir validation/test-output/T04 --baseline input/asset_register_task1.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T04_unknown_asset.csv  rows read: 2
+Baseline: baseline loaded from input/asset_register_task1.csv (3 assets)
+Valid alerts: 1  Rejected: 1
+Verdicts: {'needs_analyst_review': 1}
+  LAB-01: 1 alerts, FP=0, TP=0, review=1, matches Task 1: NO
+  REJECTED line 3 (EVENT-9202): asset not in baseline asset register
+Wrote outputs to validation/test-output/T04
+--- stderr ---

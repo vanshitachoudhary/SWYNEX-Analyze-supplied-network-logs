@@ -1,0 +1,25 @@
+event_id,asset,service,severity,event_type,decision,verdict,rule_id,rationale
+EVENT-0001,LAB-02,Installation,low,access_denied,allow,needs_analyst_review,R3,event_type says access_denied but decision is allow (contradictory); not auto-dismissed
+EVENT-0002,LAB-02,Installation,low,access_denied,deny,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0003,LAB-01,Consultation,high,configuration_change,deny,likely_true_positive,R2,high severity and denied; control acted on high-risk activity
+EVENT-0004,LAB-02,Consultation,high,login,allow,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0005,LAB-03,Repair,high,login,deny,likely_true_positive,R2,high severity and denied; control acted on high-risk activity
+EVENT-0006,LAB-03,Installation,low,configuration_change,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0007,LAB-03,Repair,medium,configuration_change,allow,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0008,LAB-03,Installation,high,configuration_change,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0009,LAB-02,Repair,low,access_denied,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,likely_false_positive,R1,low severity and allowed; no escalation or block recorded
+EVENT-0011,LAB-03,Repair,low,access_denied,deny,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0012,LAB-03,Repair,high,configuration_change,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0013,LAB-02,Repair,high,access_denied,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0014,LAB-01,Consultation,high,login,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,likely_false_positive,R1,low severity and allowed; no escalation or block recorded
+EVENT-0016,LAB-01,Installation,low,configuration_change,deny,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0017,LAB-01,Consultation,high,access_denied,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0018,LAB-02,Installation,low,login,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0019,LAB-01,Consultation,medium,configuration_change,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0020,LAB-02,Repair,high,login,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0021,LAB-01,Consultation,low,access_denied,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0022,LAB-02,Installation,high,configuration_change,allow,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0023,LAB-01,Consultation,medium,configuration_change,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)
+EVENT-0024,LAB-01,Installation,medium,access_denied,allow,needs_analyst_review,R3,event_type says access_denied but decision is allow (contradictory); not auto-dismissed

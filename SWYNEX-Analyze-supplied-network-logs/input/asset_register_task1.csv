@@ -1,0 +1,4 @@
+asset_id,owner,owner_status,event_count,services_seen,event_types_seen,severity_high,severity_medium,severity_low,decision_allow,decision_deny,decision_review,first_event_id,last_event_id,source_file
+LAB-01,NOT SUPPLIED,no owner field in practice-data.csv; not guessed,8,Consultation (6); Installation (2),access_denied (3); configuration_change (4); login (1),3,3,2,1,2,5,EVENT-0003,EVENT-0024,practice-data.csv
+LAB-02,NOT SUPPLIED,no owner field in practice-data.csv; not guessed,10,Consultation (2); Installation (5); Repair (3),access_denied (4); configuration_change (3); login (3),4,0,6,5,1,4,EVENT-0001,EVENT-0022,practice-data.csv
+LAB-03,NOT SUPPLIED,no owner field in practice-data.csv; not guessed,6,Installation (2); Repair (4),access_denied (1); configuration_change (4); login (1),3,1,2,1,2,3,EVENT-0005,EVENT-0012,practice-data.csv

@@ -1,0 +1,2 @@
+line,event_id,asset,service,severity,event_type,decision,reason
+3,EVENT-9102,LAB-01,Repair,critical,login,deny,"severity not in {low, medium, high}"

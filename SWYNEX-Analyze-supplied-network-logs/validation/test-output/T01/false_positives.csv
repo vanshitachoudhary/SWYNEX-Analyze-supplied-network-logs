@@ -1,0 +1,3 @@
+event_id,asset,service,severity,event_type,decision,verdict,rule_id,rationale
+EVENT-0010,LAB-02,Installation,low,configuration_change,allow,likely_false_positive,R1,low severity and allowed; no escalation or block recorded
+EVENT-0015,LAB-02,Consultation,low,configuration_change,allow,likely_false_positive,R1,low severity and allowed; no escalation or block recorded

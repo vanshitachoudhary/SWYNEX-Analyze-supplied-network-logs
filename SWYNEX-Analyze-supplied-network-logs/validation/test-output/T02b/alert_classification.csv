@@ -1,0 +1,2 @@
+event_id,asset,service,severity,event_type,decision,verdict,rule_id,rationale
+EVENT-9001,LAB-01,Repair,low,login,review,needs_analyst_review,R4,no clear benign or confirmed pattern (e.g. decision=review or mixed signals)

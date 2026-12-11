@@ -1,0 +1,11 @@
+$ analyze_logs.py --input validation/test-inputs/T03_invalid_severity.csv --out-dir validation/test-output/T03 --baseline input/asset_register_task1.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T03_invalid_severity.csv  rows read: 2
+Baseline: baseline loaded from input/asset_register_task1.csv (3 assets)
+Valid alerts: 1  Rejected: 1
+Verdicts: {'needs_analyst_review': 1}
+  LAB-01: 1 alerts, FP=0, TP=0, review=1, matches Task 1: NO
+  REJECTED line 3 (EVENT-9102): severity not in {low, medium, high}
+Wrote outputs to validation/test-output/T03
+--- stderr ---

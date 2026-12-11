@@ -1,0 +1,10 @@
+$ analyze_logs.py --input validation/test-inputs/T02_empty_header_only.csv --out-dir validation/test-output/T02 --baseline input/asset_register_task1.csv
+exit code: 0
+--- stdout ---
+Input: validation/test-inputs/T02_empty_header_only.csv  rows read: 0
+Baseline: baseline loaded from input/asset_register_task1.csv (3 assets)
+Valid alerts: 0  Rejected: 0
+Verdicts: {}
+WARNING: no valid records; outputs are header-only.
+Wrote outputs to validation/test-output/T02
+--- stderr ---

@@ -1,0 +1,3 @@
+event_id,asset,service,severity,event_type,decision
+EVENT-9301,LAB-02,Repair,low,access_denied,allow
+EVENT-9302,LAB-02,Repair,low,login,allow

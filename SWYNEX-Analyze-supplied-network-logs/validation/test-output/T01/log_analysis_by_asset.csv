@@ -1,0 +1,4 @@
+asset_id,owner,baseline_event_count,analyzed_alerts,reconciles_with_task1,severity_high,severity_medium,severity_low,decision_allow,decision_deny,decision_review,likely_false_positive,likely_true_positive,needs_analyst_review,false_positive_rate_pct,false_positive_event_ids
+LAB-01,NOT SUPPLIED,8,8,yes,3,3,2,1,2,5,0,1,7,0.0,none
+LAB-02,NOT SUPPLIED,10,10,yes,4,0,6,5,1,4,2,0,8,20.0,EVENT-0010; EVENT-0015
+LAB-03,NOT SUPPLIED,6,6,yes,3,1,2,1,2,3,0,1,5,0.0,none
